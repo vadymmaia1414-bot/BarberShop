@@ -47,6 +47,17 @@ html {
     gap: 15px;
 }
 
+.nav-btn_zapis {
+    background-color: green;
+    color: #000000;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+
 .nav-btn {
     background-color: var(--orange);
     color: #000;
