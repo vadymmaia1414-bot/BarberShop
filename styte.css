@@ -42,6 +42,12 @@ html {
     transform: scale(1.05); 
 }
 
+.greeting {
+    color: var(--orange);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
 .nav {
     display: flex;
     gap: 15px;
