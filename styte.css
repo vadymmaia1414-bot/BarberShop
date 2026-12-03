@@ -42,10 +42,27 @@ html {
     transform: scale(1.05); 
 }
 
+.greeting {
+    color: var(--orange);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
 .nav {
     display: flex;
     gap: 15px;
 }
+
+.nav-btn_zapis {
+    background-color: rgb(0, 255, 0);
+    color: #000000;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
 
 .nav-btn {
     background-color: var(--orange);
